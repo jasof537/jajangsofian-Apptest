@@ -9,7 +9,15 @@
       "package": "com.jajangsofian.apptest"
     },
     "ios": {
-      "bundleIdentifier": "com.jajangsofian.apptest"
+      "bundleIdentifier": "com.jajangsofian.apptest",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a8ab7ecd-c9cb-4fb4-b26e-bfb7ab6b2ba6"
+      }
     }
   }
 }
