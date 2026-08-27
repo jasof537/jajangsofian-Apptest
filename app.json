@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "jajangsofian_apptest",
+    "slug": "jajangsofian-apptest",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.jajangsofian.apptest"
+    },
+    "ios": {
+      "bundleIdentifier": "com.jajangsofian.apptest"
+    }
+  }
+}
